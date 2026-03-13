@@ -1,0 +1,28 @@
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\bin\Debug\net9.0\PracticeList.exe
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\bin\Debug\net9.0\PracticeList.deps.json
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\bin\Debug\net9.0\PracticeList.runtimeconfig.json
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\bin\Debug\net9.0\PracticeList.dll
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\bin\Debug\net9.0\PracticeList.pdb
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.AssemblyInfoInputs.cache
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.AssemblyInfo.cs
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.csproj.CoreCompileInputs.cache
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.dll
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\refint\PracticeList.dll
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.pdb
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\PracticeList.genruntimeconfig.cache
+C:\Users\javie\OneDrive\Escritorio\Isaac\PracticeList\obj\Debug\net9.0\ref\PracticeList.dll
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\bin\Debug\net9.0\PracticeList.exe
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\bin\Debug\net9.0\PracticeList.deps.json
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\bin\Debug\net9.0\PracticeList.runtimeconfig.json
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\bin\Debug\net9.0\PracticeList.dll
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\bin\Debug\net9.0\PracticeList.pdb
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.AssemblyInfoInputs.cache
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.AssemblyInfo.cs
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.csproj.CoreCompileInputs.cache
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.dll
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\refint\PracticeList.dll
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.pdb
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\PracticeList.genruntimeconfig.cache
+C:\Users\Ryzen 7\Desktop\visual estudio\issac\ev1 unidad 2\PracticeListReynoso\PracticeList\obj\Debug\net9.0\ref\PracticeList.dll
